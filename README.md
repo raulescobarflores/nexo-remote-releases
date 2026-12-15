@@ -2,7 +2,7 @@
 
 [![Sitio Web Oficial](https://img.shields.io/badge/Sitio_Web-nexoremote.netlify.app-00ad9f.svg?style=for-the-badge&logo=netlify)](https://nexoremote.netlify.app/)
 [![Plataforma](https://img.shields.io/badge/Plataforma-Windows_10_%7C_11-0078D4.svg?style=for-the-badge&logo=windows)](https://www.microsoft.com/windows)
-[![Versión](https://img.shields.io/badge/Versión-v2.1.0-blueviolet.svg?style=for-the-badge)](https://github.com/raulescobarflores/nexo-remote-releases/releases/tag/v2.1.0)
+[![Versión](https://img.shields.io/badge/Versión-v2.2.0-blueviolet.svg?style=for-the-badge)](https://github.com/raulescobarflores/nexo-remote-releases/releases/tag/v2.2.0)
 [![Arquitectura](https://img.shields.io/badge/Arquitectura-Local--First_%7C_Zero--Telemetry-10b981.svg?style=for-the-badge)](#)
 [![Criptografía](https://img.shields.io/badge/Seguridad-DPAPI_%2B_AES--256--GCM-indigo.svg?style=for-the-badge)](#)
 [![Licencia](https://img.shields.io/badge/Licencia-Propiedad_Registrada-242424.svg?style=for-the-badge)](#-términos-de-licencia-y-propiedad-intelectual)
@@ -50,37 +50,37 @@ El instalador conserva íntegramente tu base de datos SQLite en `%APPDATA%\rdp-m
 
 ---
 
-## 📥 Enlaces Oficiales de Descarga (v2.1.0)
+## 📥 Enlaces Oficiales de Descarga (v2.2.0)
 
 También puedes descargar la aplicación directamente desde la web oficial en [nexoremote.netlify.app](https://nexoremote.netlify.app/) o a través de los enlaces directos de GitHub:
 
 | Formato | Tipo de Paquete | Enlace de Descarga Directa | Suma de Verificación (SHA-256) | Caso de Uso |
 | :--- | :--- | :--- | :--- | :--- |
-| **`.exe`** | Instalador NSIS Estándar | [**Descargar Nexo Remote Setup 2.1.0.exe**](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.1.0/Nexo.Remote.Setup.2.1.0.exe) | `0f49cdce11583b4d7b904544ec4dc802e2283a978d13106230208aa94421757a` | Recomendado para usuarios individuales (asistente guiado). |
-| **`.msi`** | Windows Installer Package | [**Descargar Nexo Remote 2.1.0.msi**](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.1.0/Nexo.Remote.2.1.0.msi) | `804eb6ecc21fab942e8c3312594a06ff0df6812189155cbeafb6cb86d7ad4309` | Despliegue corporativo automatizado o políticas GPO. |
+| **`.exe`** | Instalador NSIS Estándar | [**Descargar Nexo Remote Setup 2.2.0.exe**](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.2.0/Nexo.Remote.Setup.2.2.0.exe) | `341f9ca24e990a18530db8dd6189b7add90e5d92711380c43f29385abe748a9a` | Recomendado para usuarios individuales (asistente guiado). |
+| **`.msi`** | Windows Installer Package | [**Descargar Nexo Remote 2.2.0.msi**](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.2.0/Nexo.Remote.2.2.0.msi) | `979b8d1bbb6f084e0a44d3f4b3db42e18f2b31e9b7c10b906b490beb2ca1d7cf` | Despliegue corporativo automatizado o políticas GPO. |
 
 ---
 
 ## 💻 Instalación y Parámetros
 
 ### Instalación Estándar (`.exe`)
-1. Descarga [Nexo.Remote.Setup.2.1.0.exe](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.1.0/Nexo.Remote.Setup.2.1.0.exe).
+1. Descarga [Nexo.Remote.Setup.2.2.0.exe](https://github.com/raulescobarflores/nexo-remote-releases/releases/download/v2.2.0/Nexo.Remote.Setup.2.2.0.exe).
 2. Ejecuta el instalador y sigue las instrucciones del asistente en pantalla.
 
 ### Instalación Silenciosa Corporativa (`.msi`)
 Para administradores de red que requieren despliegue desatendido en Active Directory, SCCM o Microsoft Intune:
 ```cmd
-msiexec /i "Nexo.Remote.2.1.0.msi" /qn /norestart
+msiexec /i "Nexo.Remote.2.2.0.msi" /qn /norestart
 ```
 
 ### Verificación de Integridad (PowerShell)
 Puedes verificar la integridad criptográfica de los instaladores descargados ejecutando:
 ```powershell
 # Para el instalador .exe
-Get-FileHash -Algorithm SHA256 "Nexo.Remote.Setup.2.1.0.exe"
+Get-FileHash -Algorithm SHA256 "Nexo.Remote.Setup.2.2.0.exe"
 
 # Para el instalador .msi
-Get-FileHash -Algorithm SHA256 "Nexo.Remote.2.1.0.msi"
+Get-FileHash -Algorithm SHA256 "Nexo.Remote.2.2.0.msi"
 ```
 
 ---
